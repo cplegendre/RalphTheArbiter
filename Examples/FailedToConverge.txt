@@ -1,0 +1,103 @@
+(Writing) legendre@Unau:~/Bureau/Codes/Agents/RalphTheArbiter$ python RalphTheArbiter.py
+[01 / 50]
+❌ Rejected — Initial candidate requires at least one refinement cycle.
+[02 / 50]
+❌ Rejected — Behavioral oracle failed
+[03 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[04 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[05 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[06 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[07 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[08 / 50]
+❌ Rejected — Behavioral oracle failed
+[09 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[10 / 50]
+❌ Rejected — Behavioral oracle failed
+[11 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[12 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[13 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[14 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[15 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[16 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[17 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[18 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[19 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[20 / 50]
+❌ Rejected — Behavioral oracle failed
+[21 / 50]
+❌ Rejected — Behavioral oracle failed
+[22 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[23 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[24 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[25 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[26 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[27 / 50]
+❌ Rejected — No program extracted from model output.
+[28 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[29 / 50]
+❌ Rejected — Behavioral oracle failed
+[30 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[31 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[32 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[33 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[34 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[35 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[36 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[37 / 50]
+❌ Rejected — Behavioral oracle failed
+[38 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[39 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[40 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[41 / 50]
+❌ Rejected — Behavioral oracle failed
+[42 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[43 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[44 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[45 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[46 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[47 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[48 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[49 / 50]
+❌ Rejected — Candidate identical to previous iteration. You must change the implementation in response to oracle feedback. Repeated identical submissions will not be accepted.
+[50 / 50]
+❌ Rejected — Behavioral oracle failed
+❌ Ralph failed to converge.
+
